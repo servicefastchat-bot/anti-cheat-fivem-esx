@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: transparent;
+    overflow: hidden;
+}
+
+#anticheat-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Warning Styles */
+#anticheat-warning {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+    border-radius: 15px;
+    padding: 30px;
+    min-width: 400px;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    animation: pulse 2s infinite;
+    text-align: center;
+    color: white;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 10px 40px rgba(255, 107, 107, 0.5);
+    }
+    50% {
+        box-shadow: 0 10px 60px rgba(255, 107, 107, 0.8);
+    }
+}
+
+.warning-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+#anticheat-warning h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#warning-message {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#violation-count {
+    font-size: 16px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.warning-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.warning-footer p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Banned Styles */
+#anticheat-banned {
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    border-radius: 15px;
+    padding: 30px;
+    min-width: 400px;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    color: white;
+}
+
+.banned-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+#anticheat-banned h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #e74c3c;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#ban-reason {
+    font-size: 16px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+#ban-expire {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #f39c12;
+}
+
+.banned-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.banned-footer p {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Status Styles */
+#anticheat-status {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    border-radius: 15px;
+    padding: 20px;
+    min-width: 300px;
+    max-width: 400px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.status-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#anticheat-status h1 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.status-info {
+    text-align: left;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+.status-info p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.status-info p:last-child {
+    margin-bottom: 0;
+}
+
+.status-active {
+    color: #2ecc71;
+    font-weight: bold;
+}
+
+.status-inactive {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #anticheat-warning,
+    #anticheat-banned {
+        min-width: 300px;
+        max-width: 90vw;
+        padding: 20px;
+    }
+    
+    #anticheat-status {
+        min-width: 250px;
+        max-width: 80vw;
+        top: 10px;
+        right: 10px;
+    }
+}

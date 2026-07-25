@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Cheat System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="anticheat-container">
+        <div id="anticheat-warning" class="hidden">
+            <div class="warning-icon">⚠️</div>
+            <h1>Anti-Cheat Warning</h1>
+            <div id="warning-message"></div>
+            <div id="violation-count"></div>
+            <div class="warning-footer">
+                <p>Please stop cheating or you will be banned!</p>
+            </div>
+        </div>
+        
+        <div id="anticheat-banned" class="hidden">
+            <div class="banned-icon">🔒</div>
+            <h1>You Have Been Banned</h1>
+            <div id="ban-reason"></div>
+            <div id="ban-expire"></div>
+            <div class="banned-footer">
+                <p>Contact server administration for more information.</p>
+            </div>
+        </div>
+        
+        <div id="anticheat-status" class="hidden">
+            <div class="status-icon">🛡️</div>
+            <h1>Anti-Cheat Active</h1>
+            <div class="status-info">
+                <p>System Status: <span id="system-status" class="status-active">Active</span></p>
+                <p>Detection Level: <span id="detection-level">High</span></p>
+                <p>Last Check: <span id="last-check">Just now</span></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
